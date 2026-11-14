@@ -28,7 +28,6 @@
   ```
 - Open in iTerm2: Workflow to open selected files and folders in iTerm2 from Finder
 - Open in VSCode: Workflow to open selected files and folders in VSCode from Finder
-- Open in Cursor: Workflow to open selected files and folders in Cursor from Finder
 
 ## Installation
 ```bash
