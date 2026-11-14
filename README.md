@@ -28,6 +28,9 @@
   ```
 - Open in iTerm2: Workflow to open selected files and folders in iTerm2 from Finder
 - Open in VSCode: Workflow to open selected files and folders in VSCode from Finder
+- Claude - ask: Workflow to start a new Claude chat with the selected text as the prompt (up to 16 KB)
+- Claude - codeHere: Workflow to start a new Claude Code session in the selected folder
+- Claude - send: Workflow to start a new Claude Cowork task with the selected files and folders attached (up to 32)
 
 ## Installation
 ```bash
