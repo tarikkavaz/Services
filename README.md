@@ -34,7 +34,7 @@
 
 ## Installation
 ```bash
-git clone git@github.com:tarikkavaz/Services.git ~/Library/Services
+git clone https://github.com/tarikkavaz/Services.git ~/Library/Services
 ```
 
 Add to ~/Library/Services folder and you'll see these workflows when selecting files.
